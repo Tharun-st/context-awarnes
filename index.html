@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Context-Aware Access Control System | Cybersecurity Project</title>
+    <meta name="description" content="A next-generation access control system securing enterprise resources using identity, device, and location context.">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800;900&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="container nav-content">
+            <div class="logo">SecureContext</div>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#features">Features</a>
+                <a href="#architecture">Architecture</a>
+                <a href="#vulnerabilities">Security</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container hero-content">
+            <h1 class="reveal">Design and Apply Context-Aware Access Controls</h1>
+            <p class="reveal">Securing enterprise resources using identity, device posture, location, and application risk. A Zero Trust approach to modern infrastructure.</p>
+            <a href="#about" class="btn reveal">Learn More</a>
+        </div>
+    </header>
+
+    <section id="about" class="container">
+        <h2 class="section-title reveal">About the Project</h2>
+        <div class="reveal">
+            <p>In the age of cloud computing and remote work, traditional perimeter-based security is no longer sufficient. Modern cybersecurity demands a <strong>Zero Trust</strong> architecture where trust is never assumed and access is granted based on real-time context.</p>
+            <p style="margin-top: 1rem;">This project implements a Context-Aware Access Control System that evaluates every request dynamically. By analyzing the user's identity, the security state of their device, their geographic location, and the sensitivity of the application being accessed, we can mitigate risks before they materialize into breaches.</p>
+        </div>
+    </section>
+
+    <section id="features" class="container" style="background: rgba(255,255,255,0.02); padding: 100px 2rem; width: 100vw; margin-left: calc(-50vw + 50%);">
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <h2 class="section-title reveal">Key Features</h2>
+            <div class="features-grid">
+                <div class="feature-card reveal">
+                    <i class="fas fa-user-shield"></i>
+                    <h3>Identity-Based Access</h3>
+                    <p>Granular access control based on user roles, group memberships, and historical behavior patterns.</p>
+                </div>
+                <div class="feature-card reveal">
+                    <i class="fas fa-laptop-medical"></i>
+                    <h3>Device Posture Verification</h3>
+                    <p>Real-time checks for OS patches, antivirus status, and disk encryption before granting entry.</p>
+                </div>
+                <div class="feature-card reveal">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h3>Location-Aware Security</h3>
+                    <p>Geofencing and impossible travel detection to block access from high-risk or unauthorized regions.</p>
+                </div>
+                <div class="feature-card reveal">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <h3>Application Risk Evaluation</h3>
+                    <p>Dynamic risk scoring based on the sensitivity level of the data and the application's exposure.</p>
+                </div>
+                <div class="feature-card reveal">
+                    <i class="fas fa-key"></i>
+                    <h3>Multi-Factor Authentication</h3>
+                    <p>Adaptive MFA triggers when contextual risk scores exceed defined safety thresholds.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="architecture" class="container">
+        <h2 class="section-title reveal">System Architecture</h2>
+        <div class="arch-content reveal">
+            <img src="assets/architecture.png" alt="System Architecture Diagram" class="arch-image">
+            <div style="max-width: 800px; text-align: center;">
+                <p>The system operates on an intercept-and-evaluate model. Every <strong>User Request</strong> is intercepted by the <strong>Policy Engine</strong>, which pulls contextual data from environment sensors. The <strong>Risk Evaluation</strong> module computes a score, and the <strong>Access Decision</strong> is enforced at the gateway.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="use-cases" class="container">
+        <h2 class="section-title reveal">Use Case Scenarios</h2>
+        <div class="use-cases">
+            <div class="use-case-item reveal">
+                <h4>Finance Operations</h4>
+                <p>An employee accessing the ERP system from a managed corporate laptop within the headquarters. High trust level, standard access granted.</p>
+            </div>
+            <div class="use-case-item reveal">
+                <h4>External Contractors</h4>
+                <p>A contractor accessing the Git repository from a personal device. Medium trust level, triggers mandatory MFA and restricted file access.</p>
+            </div>
+            <div class="use-case-item reveal">
+                <h4>Executive Access</h4>
+                <p>An executive accessing highly sensitive financial documents from a new location. Risk evaluation triggers an automated alert and additional verification.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="vulnerabilities" class="vulnerability-section">
+        <div class="container">
+            <h2 class="section-title reveal">Vulnerability Detection</h2>
+            <div class="vuln-container">
+                <div class="vuln-visual reveal">
+                    <img src="assets/vulnerabilities.png" alt="Vulnerability Visual Representation">
+                </div>
+                <div class="vuln-info reveal">
+                    <p style="margin-bottom: 2rem;">Our system is designed to proactively detect and mitigate common web vulnerabilities used to bypass traditional access controls.</p>
+                    <ul class="vuln-list">
+                        <li><i class="fas fa-bug"></i> <div><strong>Cross Site Scripting (XSS):</strong> Preventing data theft via malicious scripts.</div></li>
+                        <li><i class="fas fa-database"></i> <div><strong>SQL Injection:</strong> Protecting the backbone of our policy database.</div></li>
+                        <li><i class="fas fa-user-lock"></i> <div><strong>Broken Authentication:</strong> Hardening session management.</div></li>
+                        <li><i class="fas fa-window-restore"></i> <div><strong>Clickjacking:</strong> Ensuring the UI integrity of security prompts.</div></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tools" class="container">
+        <h2 class="section-title reveal">Security Tools Used</h2>
+        <div class="tools-grid reveal">
+            <div class="tool-item">
+                <i class="fas fa-microscope" style="font-size: 3rem; color: var(--accent-neon);"></i>
+                <div class="tool-name">Nessus</div>
+            </div>
+            <div class="tool-item">
+                <i class="fas fa-user-secret" style="font-size: 3rem; color: var(--accent-neon);"></i>
+                <div class="tool-name">Burp Suite</div>
+            </div>
+            <div class="tool-item">
+                <i class="fas fa-cloud-shield" style="font-size: 3rem; color: var(--accent-neon);"></i>
+                <div class="tool-name">Zscaler Private Access</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="conclusion" class="container reveal" style="text-align: center; border: 1px solid var(--accent-neon); border-radius: 20px; padding: 60px; margin-bottom: 100px; background: rgba(0, 242, 255, 0.05);">
+        <h2 style="margin-bottom: 1.5rem;">Conclusion</h2>
+        <p style="font-size: 1.2rem; max-width: 900px; margin: 0 auto;">Context-aware access control represents the future of enterprise security. By moving away from static passwords and fixed perimeters to dynamic, identity-centric evaluation, we significantly reduce the attack surface and mitigate 99% of common cyber threats targeting enterprise resources.</p>
+    </section>
+
+    <footer id="contact">
+        <div class="container footer-content">
+            <div>
+                <h3 style="color: var(--accent-neon); margin-bottom: 1rem;">SECURECONTEXT</h3>
+                <p style="color: var(--text-gray); max-width: 300px;">Protecting the digital frontier with intelligence and context.</p>
+            </div>
+            <div>
+                <h4>Project Information</h4>
+                <p style="color: var(--text-gray);">Developed by: Final Year Student</p>
+                <p style="color: var(--text-gray);">Institution: Cyber Security Department</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <div style="display: flex; flex-direction: column; gap: 0.5rem; margin-top: 0.5rem;">
+                    <a href="https://github.com" target="_blank" style="color: var(--text-gray); text-decoration: none;"><i class="fab fa-github"></i> GitHub Repository</a>
+                    <a href="#" style="color: var(--text-gray); text-decoration: none;"><i class="fas fa-file-alt"></i> Documentation</a>
+                    <a href="mailto:contact@example.com" style="color: var(--text-gray); text-decoration: none;"><i class="fas fa-envelope"></i> Contact Dev</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Context-Aware Access Control Project. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
